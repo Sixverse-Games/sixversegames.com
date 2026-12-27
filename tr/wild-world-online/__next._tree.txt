@@ -1,0 +1,10 @@
+:HL["/_next/static/chunks/0y5vttg7tc5g-.css","style"]
+:HL["/_next/static/media/space_grotesk_latin_400_normal-s.p.1c6pcavxma0qq.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/space_grotesk_latin_500_normal-s.p.33jdofnh71adk.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/space_grotesk_latin_600_normal-s.p.406z--bjzi1j-.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/assets/brand/wordmark.svg","image"]
+:HL["/assets/brand/wwo-logo-a2.svg","image",{"fetchPriority":"high"}]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":"wild-world-online","h":96,"c":"$Q3"}]]
+1:[["children",{"s":"tr","h":96,"c":"$Q2"}]]
+0:{"b":"xw-IEEe9D_RI7KRLoxNtv","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
